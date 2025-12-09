@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CommunityFix - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="index">
+
+    <header class="site-header">
+        <div class="brand">
+            <h1 id="siteTitle">CommunityFix</h1>
+            <p id="siteTag">Report — Track — Resolve</p>
+        </div>
+        <div class="header-actions">
+            <select id="langSelect"></select>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Hero Section -->
+        <section class="hero card">
+            <h2 id="heroTitle">Make your neighborhood better — one report at a time</h2>
+            <p id="heroDesc">Fast, clear reporting helps local authorities prioritize fixes.</p>
+        </section>
+
+        <!-- Citizen Sign-Up -->
+        <section class="card">
+            <h3>Citizen Sign-Up</h3>
+            <form id="citizenSignupForm" class="form">
+                <label for="citizen_fullname">Full Name</label>
+                <input type="text" id="citizen_fullname" placeholder="John Doe">
+
+                <label for="citizen_email">Email</label>
+                <input type="email" id="citizen_email" placeholder="you@example.com" required>
+
+                <label for="citizen_password">Password</label>
+                <input type="password" id="citizen_password" placeholder="Password" required>
+
+                <button type="submit" class="btn primary">Sign Up</button>
+            </form>
+        </section>
+
+        <!-- Citizen Login -->
+        <section class="card">
+            <h3>Citizen Login</h3>
+            <form id="citizenLoginForm" class="form">
+                <label for="citizen_login_id">Email or Username</label>
+                <input type="text" id="citizen_login_id" placeholder="Email or Username" required>
+
+                <label for="citizen_login_password">Password</label>
+                <input type="password" id="citizen_login_password" placeholder="Password" required>
+
+                <button type="submit" class="btn primary">Login</button>
+            </form>
+        </section>
+
+        <!-- Agent Login -->
+        <section class="card">
+            <h3>Agent Login</h3>
+            <form id="agentLoginForm" class="form">
+                <label for="agent_login_email">Email</label>
+                <input type="email" id="agent_login_email" placeholder="agent@example.com" required>
+
+                <label for="agent_login_password">Password</label>
+                <input type="password" id="agent_login_password" placeholder="Password" required>
+
+                <button type="submit" class="btn primary">Login</button>
+            </form>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>

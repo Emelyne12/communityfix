@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Companies Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="companies-dashboard" class="dashboard-body">
+
+    <header class="dashboard-header">
+        <h1 id="title-companies">Registered Companies</h1>
+
+        <div class="language-switch">
+            <button onclick="switchLang('en')">EN</button>
+            <button onclick="switchLang('fr')">FR</button>
+            <button onclick="switchLang('rw')">RW</button>
+        </div>
+    </header>
+
+    <section class="dashboard-container">
+
+        <!-- Search Box -->
+        <div class="search-area">
+            <input type="text" id="companySearch" placeholder="Search company..." onkeyup="searchCompany()">
+        </div>
+
+        <!-- Companies Grid -->
+        <div id="companyList" class="company-card-container">
+            <!-- JS will load all companies here -->
+        </div>
+
+    </section>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

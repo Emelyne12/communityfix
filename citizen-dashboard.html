@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="citizen-dashboard">
+
+    <header class="site-header">
+        <div class="brand">
+            <h1 id="siteTitle">CommunityFix</h1>
+            <p id="siteTag">Report — Track — Resolve</p>
+        </div>
+        <div class="header-actions">
+            <select id="langSelect"></select>
+            <button id="logoutBtn" class="btn small ghost">Logout</button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <h2 id="welcomeText">Welcome, Citizen</h2>
+
+        <!-- Submit a Report -->
+        <section class="card">
+            <h3>Submit a Report</h3>
+            <form id="reportForm" class="form">
+                <label for="report_title">Title</label>
+                <input type="text" id="report_title" placeholder="Problem Title" required>
+
+                <label for="report_description">Description</label>
+                <textarea id="report_description" placeholder="Describe the problem" required></textarea>
+
+                <label for="company_select">Company</label>
+                <select id="company_select"></select>
+
+                <label for="report_image">Image (optional)</label>
+                <input type="file" id="report_image" accept="image/*">
+                <div id="imagePreview" class="img-preview" aria-hidden="true"></div>
+
+                <button type="submit" class="btn primary">Submit Report</button>
+            </form>
+        </section>
+
+        <!-- Your Reports -->
+        <section class="card">
+            <h3>Your Reports</h3>
+            <div id="citizenReports" class="issues-grid">
+                <!-- JS dynamically loads citizen reports here -->
+            </div>
+        </section>
+
+      </main>
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

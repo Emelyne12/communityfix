@@ -1,0 +1,182 @@
+:root{
+  --primary:#009A4E;
+  --primary-600:#007238;
+  --secondary:#E8F5E9;
+  --bg:#f4faf6;
+  --card:#ffffff;
+  --text:#06201a;
+  --muted:#4b5563;
+  --accent:#06b6d4;
+  --success:#10b981;
+  --danger:#ef4444;
+}
+
+/* ---------------- GLOBAL ---------------- */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---------------- HEADER ---------------- */
+.site-header, .dashboard-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 22px;
+  background:linear-gradient(90deg,var(--primary),var(--primary-600));
+  color:white;
+  box-shadow:0 8px 20px rgba(3,7,18,0.08);
+}
+.brand h1{margin:0;font-size:18px}
+.brand p{margin:3px 0 0;font-size:12px;opacity:0.95}
+.header-actions{display:flex;gap:10px;align-items:center}
+.header-actions select{padding:8px;border-radius:8px;border:none}
+
+/* ---------------- NAV ---------------- */
+.top-nav{display:flex;gap:10px;padding:10px 20px;background:transparent;border-bottom:1px solid rgba(0,0,0,0.03)}
+.top-nav a{text-decoration:none;color:var(--text);padding:6px 10px;border-radius:6px;font-weight:600}
+
+/* ---------------- LAYOUT ---------------- */
+.container{max-width:1100px;margin:18px auto;padding:0 16px}
+.card{background:var(--card);border-radius:10px;padding:16px;margin-bottom:14px;box-shadow:0 6px 16px rgba(3,7,18,0.04)}
+
+/* ---------------- HERO ---------------- */
+.hero{display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;border-radius:12px}
+.hero h2{font-size:20px;margin:0 0 8px}
+.hero p{margin:0 0 12px;color:var(--muted)}
+
+/* ---------------- TYPOGRAPHY ---------------- */
+h3{color:var(--primary)}
+.muted{color:var(--muted);font-size:13px}
+
+/* ---------------- BUTTONS ---------------- */
+.btn{display:inline-block;padding:9px 12px;border-radius:8px;border:none;cursor:pointer;font-weight:700;text-decoration:none}
+.btn.small{padding:7px 10px;font-size:13px}
+.btn.primary{background:var(--primary);color:white}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.12);color:white}
+.btn:hover{opacity:0.95}
+
+/* ---------------- FORMS ---------------- */
+.form label{display:block;margin:8px 0;font-weight:700;color:var(--text)}
+input[type="text"],input[type="email"],input[type="password"],select,textarea,input[type="file"]{
+  width:100%;padding:10px;border-radius:8px;border:1px solid rgba(6,37,24,0.06);background:transparent;font-size:14px;margin-top:6px
+}
+textarea{min-height:100px;resize:vertical;padding-top:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cta-row{display:flex;gap:10px}
+
+/* ---------------- ISSUES GRID ---------------- */
+.issues-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
+.issue{background:linear-gradient(180deg,var(--card),#fbfffb);border-radius:10px;padding:12px;border-left:6px solid var(--primary);box-shadow:0 8px 18px rgba(3,7,18,0.04)}
+.issue h4{margin:0}
+.issue p{margin:8px 0;color:var(--muted);font-size:14px}
+.meta{display:flex;gap:8px;flex-wrap:wrap}
+.tag{background:rgba(0,154,78,0.08);color:var(--primary);padding:4px 8px;border-radius:999px;font-weight:700;font-size:12px}
+
+/* ---------------- IMAGE PREVIEW ---------------- */
+.img-preview{margin-top:8px;max-width:160px;max-height:120px;overflow:hidden;border-radius:8px;border:1px solid rgba(0,0,0,0.04)}
+
+/* ---------------- TOAST ---------------- */
+.hidden{display:none}
+.toast{position:fixed;right:16px;bottom:16px;background:var(--primary);color:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.14);z-index:80}
+
+/* ---------------- DASHBOARD ---------------- */
+.dashboard-body{
+  font-family:"Poppins", sans-serif;
+  background: linear-gradient(to bottom right, #1a2a6c, #b21f1f, #fdbb2d);
+  min-height:100vh;
+  margin:0;
+  padding:0;
+  color:white;
+}
+.dashboard-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+}
+.dashboard-header h1{
+  font-size:32px;
+  font-weight:bold;
+}
+.language-switch button{
+  background:white;
+  color:#1a2a6c;
+  border:none;
+  padding:8px 15px;
+  margin-left:8px;
+  border-radius:5px;
+  cursor:pointer;
+  font-weight:bold;
+}
+.language-switch button:hover{
+  background:#ddd;
+}
+.dashboard-container{
+  padding:20px;
+}
+.search-area{
+  text-align:center;
+  margin-bottom:20px;
+}
+.search-area input{
+  width:60%;
+  padding:12px;
+  border-radius:8px;
+  border:none;
+  font-size:16px;
+}
+.company-card-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:20px;
+}
+.company-card{
+  background: rgba(255,255,255,0.2);
+  padding:20px;
+  border-radius:16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform .2s;
+}
+.company-card:hover{
+  transform: translateY(-5px);
+}
+.company-name{
+  font-size:22px;
+  font-weight:bold;
+}
+.company-category{
+  font-size:16px;
+  opacity:0.9;
+}
+.company-status{
+  margin-top:10px;
+  font-weight:bold;
+}
+.btn-report{
+  margin-top:15px;
+  background:#fdbb2d;
+  padding:10px;
+  width:100%;
+  border:none;
+  color:black;
+  font-weight:bold;
+  border-radius:8px;
+  cursor:pointer;
+}
+.btn-report:hover{
+  background:#ffe08a;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width:880px){
+  .row{grid-template-columns:1fr}
+  .top-nav{overflow:auto;white-space:nowrap;padding-left:12px}
+  .search-area input{width:90%}
+}

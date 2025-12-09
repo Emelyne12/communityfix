@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="agent-dashboard">
+
+    <header class="site-header">
+        <div class="brand">
+            <h1 id="siteTitle">CommunityFix</h1>
+            <p id="siteTag">Report — Track — Resolve</p>
+        </div>
+        <div class="header-actions">
+            <select id="langSelect"></select>
+            <button id="agentLogoutBtn" class="btn small ghost">Logout</button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <h2>Agent Dashboard</h2>
+
+        <!-- Agent Profile -->
+        <section class="card">
+            <h3>Your Profile</h3>
+            <div id="agentProfile">
+                <!-- JS dynamically loads agent info -->
+            </div>
+        </section>
+
+        <!-- Reports assigned to agent's company -->
+        <section class="card">
+            <h3>Reports for Your Company</h3>
+            <div id="agentReports" class="issues-grid">
+                <!-- JS dynamically loads reports assigned to the agent's company -->
+            </div>
+        </section>
+
+    </main>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
